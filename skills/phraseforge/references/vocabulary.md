@@ -1,6 +1,6 @@
 # Vocabulary block
 
-A fenced code block with info string `lesson-vocabulary lang=<lang3> script=<script>`.
+A fenced code block with info string `vocabulary lang=<lang3> script=<script>`.
 
 Each line is one entry, one of these four shapes:
 
@@ -56,7 +56,7 @@ If unsure, omit grammar marks.
 Latin-script language (German):
 
 ````mdx
-```lesson-vocabulary lang=deu script=latn
+```vocabulary lang=deu script=latn
 das Haus {N n sg} = dom
 laufen {V} = biec, biegać
 schnell {Adv} = szybko
@@ -66,7 +66,7 @@ schnell {Adv} = szybko
 Non-Latin script (Arabic) — transcription required:
 
 ````mdx
-```lesson-vocabulary lang=arb script=arab
+```vocabulary lang=arb script=arab
 لماذا {Adv} [limaḏā] = dlaczego
 فاض {V} [fāḍa] = wezbrał (o rzece)
 نهر الفرات {N m sg} [nahru al-Furāt] = rzeka Eufrat

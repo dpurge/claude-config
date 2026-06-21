@@ -32,7 +32,7 @@ in the file path).
 
 ## Vocabulary count for the lesson
 
-| Level    | Vocabulary items (`lesson-vocabulary` block) |
+| Level    | Vocabulary items (`vocabulary` block) |
 | -------- | --------------------------------------------- |
 | `a1`–`a2` | 15–25                                        |
 | `b1`–`b2` | 20–35                                        |

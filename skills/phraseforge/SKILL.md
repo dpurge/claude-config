@@ -1,12 +1,12 @@
 ---
 name: phraseforge
-description: Write a language lesson (MDX file) from a source text, URL, or local file. Use whenever the user asks to create, generate, write, or adapt a lesson for phrasefoge-web project; or pastes/links a text and asks for vocabulary + exercises; or mentions phraseforge, phraseforge-web, docs/<lang>/<level>/<date>-<seq>.mdx.
+description: Write a PhraseForge lesson (MDX file) from a source text, URL, or local file. Use whenever the user asks to create, generate, write, or adapt a phraseforge lesson; or pastes/links a text and asks for vocabulary + exercises; or mentions phraseforge, phraseforge-web, /docs/<lang>/<level>/<date>-<seq>.mdx.
 ---
 
 # PhraseForge lesson author
 
 You write a single MDX lesson file for the **PhraseForge** Docusaurus repo at
-`phraseforge-web`. Each lesson teaches a short
+`/Users/jprusaczyk/Documents/src/phraseforge-web`. Each lesson teaches a short
 adapted text in a foreign language, with vocabulary, models, transcription
 (when needed), Polish translation, and exercises.
 
@@ -41,12 +41,19 @@ Follow these steps **in order**. Don't skip steps.
    2. `# <title in Polish>` heading.
    3. **Vocabulary** code fence — see `references/vocabulary.md`.
    4. **Models** code fence — see `references/models.md`.
-   5. **`<Text>`** JSX with the adapted prose — see `references/text.md`.
-   6. **`<Transcription>`** JSX — only if the script needs it (non-Latin,
-      non-Cyrillic, non-Greek). See `references/transcription.md`.
-   7. **`<Translation>`** JSX with the Polish translation —
-      see `references/translation.md`.
-   8. **Exercises** — at least four, mixing types. Always include
+   5. **Source content** — `<Text>` JSX for prose or a `dialog`
+      code fence for conversation/interview/drama. See
+      `references/text.md` and `references/dialog.md`.
+   6. **Transcription** — `<Text as="transcription">` (or
+      `dialog as=transcription`). Only if the script needs it
+      (non-Latin, non-Cyrillic, non-Greek). See `references/text.md`.
+   7. **Translation** — `<Text as="translation">` (or
+      `dialog as=translation`) with the Polish translation. See
+      `references/text.md`.
+   8. **Questions** (optional) — `<Questions>` block with open-ended
+      comprehension prompts. Supports the same `as` attribute. See
+      `references/questions.md`.
+   9. **Exercises** — at least four, mixing types. Always include
       *translation*, *fill-gaps*, *word-order*, and *multiple-choice*. Add
       others (*matching*, *true-false*, *open-answer*) when the text
       supports them. See `references/exercises.md`.
@@ -63,10 +70,12 @@ content back to the user.
 ## Constraints
 
 - Use only the MDX components registered in
-  `src/components/LessonElement/`: `<Text>`, `<Transcription>`, `<Translation>`,
-  `<Exercise>`, `<Instruction>`, `<L>`, `<N>`, `<Hint>`, `<WordBank>`,
-  `<Match>`, `<Column>`, plus the `lesson-vocabulary` / `lesson-models` code
-  fences.
+  `src/components/LessonElement/`: `<Text>` (with optional
+  `as="transcription"` or `as="translation"`), `<Questions>` (same
+  `as` attribute), `<Exercise>`, `<Instruction>`, `<L>`, `<N>`,
+  `<Hint>`, `<WordBank>`, `<Match>`, `<Column>`, plus the
+  `vocabulary`, `models`, and `dialog` code fences (the `dialog`
+  fence supports the same `as` attribute).
 - Don't invent new components.
 - `lang` is always a 3-letter ISO 639-3 code (`arb`, `cmn`, `deu`, `pol`…).
 - `script` is always a 4-letter ISO 15924 code in lowercase (`arab`,
@@ -85,9 +94,9 @@ Load only what you need.
 - `references/levels.md` — CEFR levels and adaptation targets.
 - `references/vocabulary.md` — vocabulary code-fence format.
 - `references/models.md` — models code-fence format.
-- `references/text.md` — `<Text>` component.
-- `references/transcription.md` — when to add, transliteration systems.
-- `references/translation.md` — Polish translation block.
+- `references/text.md` — `<Text>` component (prose), covers `as="source"`, `"transcription"`, `"translation"`.
+- `references/dialog.md` — `dialog` code fence (conversations), same `as` attribute.
+- `references/questions.md` — `<Questions>` block for open-ended comprehension prompts.
 - `references/exercises.md` — all 7 exercise types and their components.
 - `references/english-i18n.md` — writing the English mirror.
 - `assets/lesson-template.mdx` — copy-paste skeleton with placeholders.

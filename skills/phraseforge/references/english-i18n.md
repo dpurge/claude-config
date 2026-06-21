@@ -22,16 +22,25 @@ In the English file, replace these Polish elements with English:
    - `title:` → English title
    - `description:` → English description
 2. **`# H1` heading** → English
-3. **`lesson-vocabulary` block**: the right-hand side of every `=`
+3. **`vocabulary` block**: the right-hand side of every `=`
    (the Polish gloss) becomes the English gloss. Headwords and
    transcriptions stay unchanged.
-4. **`lesson-models` block**: same — translate only the right-hand side.
-5. **`<Text>` block**: unchanged. The foreign-language text stays as-is.
-6. **`<Transcription>` block** (if present): unchanged.
-7. **`<Translation>`**:
+4. **`models` block**: same — translate only the right-hand side.
+5. **Source content** (`<Text>` or `dialog`, no `as`): unchanged. The
+   foreign-language content stays as-is.
+6. **Transcription block** (`<Text as="transcription">` or
+   `dialog as=transcription`, if present): unchanged.
+7. **Translation block** (`<Text as="translation">` or
+   `dialog as=translation`):
    - Change `lang="pol"` to `lang="eng"`.
    - Replace the Polish prose with the English translation.
-8. **Every `<Exercise>` block**:
+8. **`<Questions>` block** (if present):
+   - The source block (no `as`) and any `as="transcription"` mirror
+     are unchanged.
+   - For the `<Questions as="translation">` mirror, change
+     `lang="pol"` to `lang="eng"` and replace each Polish question
+     with the English translation.
+9. **Every `<Exercise>` block**:
    - Translate every `<Instruction>` text to English.
    - Translate every `<N>...</N>` prompt to English (it was Polish).
    - Translate the **right column** (`<Column lang="pol" script="latn">`)
@@ -44,8 +53,9 @@ In the English file, replace these Polish elements with English:
 
 ## Don't change
 
-- `lang` and `script` on `<Exercise>`, `<Text>`, `<Transcription>` (they
-  describe the foreign language, not the explanation language).
+- `lang` and `script` on `<Exercise>` or on source/transcription
+  `<Text>` / `dialog` blocks (they describe the foreign language, not
+  the explanation language).
 - The foreign-language content itself.
 - Vocabulary headwords and transcriptions.
 

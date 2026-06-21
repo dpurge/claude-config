@@ -58,13 +58,18 @@ format. The skeleton in `assets/lesson-template.mdx` shows the layout.
 
 1. Frontmatter (`title:`, `description:` only)
 2. `# <Polish title>` heading
-3. `lesson-vocabulary` code fence
-4. `lesson-models` code fence
-5. `<Text lang script>` with the adapted text
-6. `<Transcription lang script system>` (only if script is not
-   `latn`/`cyrl`/`grek`)
-7. `<Translation lang="pol" script="latn">` with the Polish translation
-8. Four to seven `<Exercise type lang script>` blocks
+3. `vocabulary` code fence
+4. `models` code fence
+5. Source content — `<Text lang script>` for prose **or** a `dialog`
+   code fence for conversation/interview/drama
+6. `<Text as="transcription" lang script system>` (only if script is
+   not `latn`/`cyrl`/`grek`)
+7. `<Text as="translation" lang="pol" script="latn">` with the Polish
+   translation (or `dialog as=translation` if the source is a dialog)
+8. `<Questions lang script>` (optional) — open-ended comprehension
+   prompts; mirror with `as="transcription"` / `as="translation"`
+   for non-Latin sources
+9. Four to seven `<Exercise type lang script>` blocks
 
 ## 8. Write the file
 
@@ -76,8 +81,8 @@ If the user said "translate to English" or "and English version":
 write the same lesson at
 `i18n/en/docusaurus-plugin-content-docs/current/<lang3>/<level>/<same-filename>.mdx`
 with English in place of Polish for `title`, `description`,
-`<Translation lang="eng">`, every `<Instruction>`, every `<N>`, and the
-prose translation. See `references/english-i18n.md`.
+`<Text as="translation" lang="eng">`, every `<Instruction>`, every
+`<N>`, and the prose translation. See `references/english-i18n.md`.
 
 ## 10. Confirm
 

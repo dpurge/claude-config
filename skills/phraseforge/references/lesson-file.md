@@ -35,14 +35,27 @@ Right after the frontmatter, repeat the title as an H1 heading:
 
 Always in this order. Skip a section only when noted.
 
-1. `lesson-vocabulary` code fence
-2. `lesson-models` code fence
-3. `<Text>` JSX
-4. `<Transcription>` JSX — **skip** when script is `latn`, `cyrl`, or `grek`.
-5. `<Translation>` JSX (Polish)
-6. Exercises — at least 4 `<Exercise>` blocks of mixed types.
+1. `vocabulary` code fence
+2. `models` code fence
+3. **Source content** — `<Text>` JSX **or** `dialog` code fence
+   (no `as`, or `as=source`). Use `dialog` for
+   conversation/interview/drama sources; `<Text>` for prose.
+4. **Transcription** — `<Text as="transcription">` or
+   `dialog as=transcription`, matching the shape of step 3.
+   **Skip** when source script is `latn`, `cyrl`, or `grek`.
+5. **Translation** (Polish) — `<Text as="translation">` or
+   `dialog as=translation`. The two styles are interchangeable;
+   pick whichever reads better.
+6. **Questions** (optional) — `<Questions>` for open-ended
+   comprehension/discussion prompts. Supports the same `as`
+   attribute, so non-Latin lessons can mirror with
+   `<Questions as="transcription">` and `<Questions as="translation">`.
+   See `references/questions.md`.
+7. Exercises — at least 4 `<Exercise>` blocks of mixed types.
 
-Separate each section by a single blank line.
+Separate each section by a single blank line. See
+`references/text.md` and `references/dialog.md` for the `as`
+attribute reference.
 
 ## Skeleton
 

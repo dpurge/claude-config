@@ -1,6 +1,6 @@
 # Models block
 
-A fenced code block with info string `lesson-models lang=<lang3> script=<script>`.
+A fenced code block with info string `models lang=<lang3> script=<script>`.
 
 Models show **phrase patterns and progressively built example sentences**
 that combine the vocabulary into usable chunks. Each line is one entry,
@@ -19,7 +19,7 @@ syntactically the same as a vocabulary line **but without grammar marks**:
 Build up from short pieces to a full sentence, like this Arabic example:
 
 ````mdx
-```lesson-models lang=arb script=arab
+```models lang=arb script=arab
 لماذا [limaḏā] = dlaczego
 فاض [fāḍa] = wezbrał (o rzece)
 نهر الفرات [nahru al-Furāt] = rzeka Eufrat
@@ -41,7 +41,7 @@ the text. Aim for 20–60 lines total.
 ## Latin-script example (German)
 
 ````mdx
-```lesson-models lang=deu script=latn
+```models lang=deu script=latn
 das Haus = dom
 mein Haus = mój dom
 in meinem Haus = w moim domu

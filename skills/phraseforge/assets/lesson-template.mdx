@@ -5,13 +5,13 @@ description: "<Polish description, e.g. 'Adaptacja artykułu BBC z YYYY-MM-DD: <
 
 # <Polish title>
 
-```lesson-vocabulary lang=<lang3> script=<script>
+```vocabulary lang=<lang3> script=<script>
 <foreign headword 1> {<grammar marks?>} [<transcription if non-Latin>] = <Polish translation>
 <foreign headword 2> {<grammar marks?>} [<transcription if non-Latin>] = <Polish translation>
 ...
 ```
 
-```lesson-models lang=<lang3> script=<script>
+```models lang=<lang3> script=<script>
 <foreign phrase 1> [<transcription if non-Latin>] = <Polish translation>
 <foreign phrase 2> [<transcription if non-Latin>] = <Polish translation>
 <foreign full sentence 1> [<transcription if non-Latin>] = <Polish full sentence translation>
@@ -31,7 +31,7 @@ description: "<Polish description, e.g. 'Adaptacja artykułu BBC z YYYY-MM-DD: <
 
 </Text>
 
-<Transcription lang="<lang3>" script="<script>" system="<system name>">
+<Text as="transcription" lang="<lang3>" script="latn" system="<system name>">
 
 ## <Transliterated heading>
 
@@ -39,9 +39,9 @@ description: "<Polish description, e.g. 'Adaptacja artykułu BBC z YYYY-MM-DD: <
 
 <Second paragraph transliterated.>
 
-</Transcription>
+</Text>
 
-<Translation lang="pol" script="latn">
+<Text as="translation" lang="pol" script="latn">
 
 ## <Polish heading>
 
@@ -49,7 +49,15 @@ description: "<Polish description, e.g. 'Adaptacja artykułu BBC z YYYY-MM-DD: <
 
 <Second Polish paragraph.>
 
-</Translation>
+</Text>
+
+<Questions lang="<lang3>" script="<script>">
+
+1. <First open-ended question.>
+2. <Second open-ended question.>
+3. <Third open-ended question.>
+
+</Questions>
 
 <Exercise type="translation" lang="<lang3>" script="<script>">
 
@@ -94,16 +102,19 @@ description: "<Polish description, e.g. 'Adaptacja artykułu BBC z YYYY-MM-DD: <
 <Instruction>Wybierz poprawne tłumaczenie podanego słowa lub frazy.</Instruction>
 
 1. <N><Polish prompt 1></N>
+
    a) <foreign option>
    b) <foreign option>
    c) <foreign option>
 
 2. <N><Polish prompt 2></N>
+
    a) <foreign option>
    b) <foreign option>
    c) <foreign option>
 
 3. <N><Polish prompt 3></N>
+
    a) <foreign option>
    b) <foreign option>
    c) <foreign option>
